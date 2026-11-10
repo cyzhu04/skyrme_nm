@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-08",
+  "sources": [
+    {
+      "reference_id": "Chen2010_arXiv1004.4672v2",
+      "doi": "10.1103/PhysRevC.82.024321",
+      "url": "https://arxiv.org/pdf/1004.4672v2",
+      "journal_year": 2010,
+      "version": "arXiv:1004.4672v2, 2010-08-23",
+      "accessed": "公开PDF；APS出版页确认2010-08-30出版。PDF自动日期页眉不代替发表年。",
+      "locator": "Section II, PDF page 4, Eqs. (2)-(5); PDF page 5, Eqs. (13)-(21)",
+      "used_for": ["标准t0/t3/动量项的系数、符号和归一化", "两个梯度系数"],
+      "finding": "所读EDF式与交接§4.1及§5.2梯度式一致。该文σ对应本项目密度指数α；该文MSL的α、C另有含义，不能直接代入本程序字段。"
+    },
+    {
+      "reference_id": "Dutra2012_arXiv1202.3902v2",
+      "doi": "10.1103/PhysRevC.85.035201",
+      "url": "https://arxiv.org/pdf/1202.3902v2",
+      "journal_year": 2012,
+      "version": "arXiv:1202.3902v2, 2012-05-29",
+      "accessed": "公开PDF与HTML；APS出版页确认2012-03-05出版。",
+      "locator": "Section II Eqs. (1)-(4), (8)-(12); Section IV.A Eqs. (45),(46); Table II",
+      "used_for": ["独立Hν组成表达式", "对称能、Q0及Kprime符号约定", "等标量/等矢量质量", "三套原始力外部核对"],
+      "finding": "独立参考取标准单密度项、t4=t5=0；Hν使用δ=(ρn−ρp)/ρ，与原文y=ρp/ρ通过δ=1−2y相接。Table I为约束，核物质表是Table II。"
+    }
+  ],
+  "derived_here": ["在固定τ的EDF密度偏导中保留重排，再加Cq kFq²得到μ", "L族x0/x3变换、精确Δe=δ²ΔS及Ksym/Qsym联动为代数推导，另由生产模块和独立测试核对"],
+  "not_claimed": ["并未复现Dutra全部宏观/微观约束", "并未证明自旋或有限q稳定性", "并未复现有限核/RPA/TDHF"]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "force_id": "SIII",
+  "density_term_convention": "t3_over_6",
+  "convention": "standard_Skyrme_t3_over_6",
+  "parameters": {
+    "t0": -1128.75,
+    "t1": 395.0,
+    "t2": -95.0,
+    "t3": 14000.0,
+    "x0": 0.45,
+    "x1": 0.0,
+    "x2": 0.0,
+    "x3": 1.0,
+    "alpha": 1.0,
+    "W0": 120.0,
+    "hbar2m_n": 20.73,
+    "hbar2m_p": 20.73,
+    "c4": 1.0
+  },
+  "model": {"temperature_MeV": 0, "spin_polarized": false, "pairing": false, "coulomb": false, "electrons": false, "finite_A_cm_correction": false},
+  "source": "用户交接工作流程 handoff_v1 (2026-11-08)，第6节三套原始参数；原来源 ZrSnWS/_batch_20261105/forces.json；未替换网络版本末位。"
+}

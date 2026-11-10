@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "force_id": "SkMstar",
+  "density_term_convention": "t3_over_6",
+  "convention": "standard_Skyrme_t3_over_6",
+  "parameters": {
+    "t0": -2645.0,
+    "t1": 410.0,
+    "t2": -135.0,
+    "t3": 15595.0,
+    "x0": 0.09,
+    "x1": 0.0,
+    "x2": 0.0,
+    "x3": 0.0,
+    "alpha": 0.16666666666666666,
+    "W0": 130.0,
+    "hbar2m_n": 20.73,
+    "hbar2m_p": 20.73,
+    "c4": 1.0
+  },
+  "model": {"temperature_MeV": 0, "spin_polarized": false, "pairing": false, "coulomb": false, "electrons": false, "finite_A_cm_correction": false},
+  "source": "用户交接工作流程 handoff_v1 (2026-11-08)，第6节三套原始参数；原来源 ZrSnWS/_batch_20261105/forces.json；未替换网络版本末位。"
+}

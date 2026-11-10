@@ -1,0 +1,205 @@
+{
+  "created": "2026-11-10",
+  "source_module": "ZrSnWS/skyrme_nm",
+  "original_files_modified": false,
+  "copied_files": [
+    {
+      "source_path": "README.md",
+      "repository_path": "docs/ORIGINAL_README_20261110.md",
+      "sha256": "b04058c6a10c53152a344255a81521256cf7d7cf26fcfbe0ffd46e7df13d2491",
+      "bytes": 7292
+    },
+    {
+      "source_path": "pyproject.toml",
+      "repository_path": "pyproject.toml",
+      "sha256": "b0add5673979cda6911992fdea9855247e1f319dcf26f7577f757e2777fda773",
+      "bytes": 563
+    },
+    {
+      "source_path": "setup.py",
+      "repository_path": "setup.py",
+      "sha256": "c84906d5c958f3498cae3857fa40a47dd0191ab3288729781cd956113a23fa61",
+      "bytes": 505
+    },
+    {
+      "source_path": "MANIFEST.in",
+      "repository_path": "MANIFEST.in",
+      "sha256": "08460bd3f77a5576a977c2f68a7a39e7192f50a0ff87358204815c789411cf2e",
+      "bytes": 144
+    },
+    {
+      "source_path": "skyrme_nm/__init__.py",
+      "repository_path": "skyrme_nm/__init__.py",
+      "sha256": "feddfde830e151499e09901ad27234cb2c193380b44c01db9278c191a0f1b74c",
+      "bytes": 170
+    },
+    {
+      "source_path": "skyrme_nm/__main__.py",
+      "repository_path": "skyrme_nm/__main__.py",
+      "sha256": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+      "bytes": 79
+    },
+    {
+      "source_path": "skyrme_nm/cli.py",
+      "repository_path": "skyrme_nm/cli.py",
+      "sha256": "19ce932f7c90c4c61d5d5830d60652435f61c177235ba8f403de2ae13a0a7041",
+      "bytes": 21220
+    },
+    {
+      "source_path": "skyrme_nm/family.py",
+      "repository_path": "skyrme_nm/family.py",
+      "sha256": "5ce985d75c759b3482e724bf80e2fba463ceb905dc104de11c553ad269a98f6f",
+      "bytes": 15290
+    },
+    {
+      "source_path": "skyrme_nm/parameters.py",
+      "repository_path": "skyrme_nm/parameters.py",
+      "sha256": "92823d8b73567e480e462b2fe7976c528beeef8955a9ec17e92201173b7504f3",
+      "bytes": 9138
+    },
+    {
+      "source_path": "skyrme_nm/reporting.py",
+      "repository_path": "skyrme_nm/reporting.py",
+      "sha256": "a82221ce021e507bb6937dc003faf5161587a7df93a69cef3a9c837af2882017",
+      "bytes": 15786
+    },
+    {
+      "source_path": "skyrme_nm/saturation.py",
+      "repository_path": "skyrme_nm/saturation.py",
+      "sha256": "b8cac9e1e162d5c2cd2d03c937f27d5eabd4f098708d007635788df6a3646889",
+      "bytes": 9990
+    },
+    {
+      "source_path": "skyrme_nm/symmetry.py",
+      "repository_path": "skyrme_nm/symmetry.py",
+      "sha256": "0e98214d34830e2bab00e1c7168597fd298a5c971baeb79b3675328563a0034b",
+      "bytes": 3777
+    },
+    {
+      "source_path": "skyrme_nm/uniform.py",
+      "repository_path": "skyrme_nm/uniform.py",
+      "sha256": "50738f24ca92af2ec45fa8c50bc463977698d7d28300474c9189d04621ab3d14",
+      "bytes": 9255
+    },
+    {
+      "source_path": "skyrme_nm/validation.py",
+      "repository_path": "skyrme_nm/validation.py",
+      "sha256": "4c1147b836eda1a27801bd1e623085ffc38a98c29fb38a039aeb77bc7d9443ee",
+      "bytes": 37618
+    },
+    {
+      "source_path": "tests/test_core.py",
+      "repository_path": "tests/test_core.py",
+      "sha256": "7ed346ea1847f9b132f8f2e2b25b0b7e31dcfb7c642f129db3c6f560e291cad9",
+      "bytes": 11256
+    },
+    {
+      "source_path": "tests/test_derivatives_family.py",
+      "repository_path": "tests/test_derivatives_family.py",
+      "sha256": "c11ad99ec60c3fddaa1874285adff807d3e763e03bc13dae82a9a514b1f11afb",
+      "bytes": 14076
+    },
+    {
+      "source_path": "tests/test_integration.py",
+      "repository_path": "tests/test_integration.py",
+      "sha256": "4ad570f0d24da5e8eb2cfca4d49949d706d8afaaf7d8595c9b74d034943f1fdf",
+      "bytes": 4590
+    },
+    {
+      "source_path": "tests/test_validation.py",
+      "repository_path": "tests/test_validation.py",
+      "sha256": "47c35a68bd7eb7b80f2634706bf90d59b1f92e1cfb6173f6ac99e83d5ed2e77d",
+      "bytes": 7170
+    },
+    {
+      "source_path": "docs/formula_map.md",
+      "repository_path": "docs/formula_map.md",
+      "sha256": "d03f40c16cfe4834a4b8ea1b2a531fb4a4b343b6e16011a120b5ab320da03439",
+      "bytes": 2566
+    },
+    {
+      "source_path": "docs/fortran_mapping.md",
+      "repository_path": "docs/fortran_mapping.md",
+      "sha256": "80a6984ec7c5ae783ff8bf1d154a88c5e48ffa8bde2e7c0c2bf244ebbe093d5d",
+      "bytes": 1608
+    },
+    {
+      "source_path": "docs/handoff_20261108.md",
+      "repository_path": "docs/handoff_20261108.md",
+      "sha256": "91930686ebea70a08b20da2fc6f741c51bdaa27bf732e4fa8fb4447fe1dcb61c",
+      "bytes": 32627
+    },
+    {
+      "source_path": "docs/implementation_contract.md",
+      "repository_path": "docs/implementation_contract.md",
+      "sha256": "8996afe8458f589c70889fa6a13f29006f7c69797e3d78fa938c5025e0e37386",
+      "bytes": 3132
+    },
+    {
+      "source_path": "docs/independent_review.md",
+      "repository_path": "docs/independent_review.md",
+      "sha256": "903e7742d19fc2ee841fbb465f2f5bb5479a7b72d53d23d57c51424c43a4b24f",
+      "bytes": 5457
+    },
+    {
+      "source_path": "docs/literature_design.md",
+      "repository_path": "docs/literature_design.md",
+      "sha256": "cd37a7c30dd9fb252cce9c414e309a4af84de58ced8e14da6f0b12c0f988b1ba",
+      "bytes": 2960
+    },
+    {
+      "source_path": "docs/review_resolutions.md",
+      "repository_path": "docs/review_resolutions.md",
+      "sha256": "07706b4ae11ff4c2b44de102033a801e569bda43f24cd1268c01377d4a91800a",
+      "bytes": 1489
+    },
+    {
+      "source_path": "examples/inspect_Sly4.py",
+      "repository_path": "examples/inspect_Sly4.py",
+      "sha256": "429b0ece606c60fd4976b4ae53b2b22fb500a15dfb9c4d39217b4a4f742fbaf3",
+      "bytes": 499
+    },
+    {
+      "source_path": "data/forces/SIII.json",
+      "repository_path": "data/forces/SIII.json",
+      "sha256": "f06a7f6e15e55b171205402cdb15813788f48c580ac2beb9855eb1c37523ccc1",
+      "bytes": 708
+    },
+    {
+      "source_path": "data/forces/SkMstar.json",
+      "repository_path": "data/forces/SkMstar.json",
+      "sha256": "50dd0fb9061652c26c1898167a6b717e7c42b0ad7a40d6eb8ef87de8106d9678",
+      "bytes": 727
+    },
+    {
+      "source_path": "data/forces/SLy4.json",
+      "repository_path": "data/forces/SLy4.json",
+      "sha256": "4e7fb8d3d99137e6736c38d7bf44ab8ccf2ed9341d0a351d3ca520567f096c9a",
+      "bytes": 740
+    },
+    {
+      "source_path": "data/references/dutra_2012.json",
+      "repository_path": "data/references/dutra_2012.json",
+      "sha256": "8b5dfe8df1129e48e7bdb6f5b5e2f525d6cb014a75007a1d699f3cf7716bfae7",
+      "bytes": 3026
+    },
+    {
+      "source_path": "data/references/formula_sources.json",
+      "repository_path": "data/references/formula_sources.json",
+      "sha256": "048c409835bf089a7a2e691170deff9f8ebc8430482e32353f2d069389961495",
+      "bytes": 1868
+    },
+    {
+      "source_path": "data/references/handoff_regression.json",
+      "repository_path": "data/references/handoff_regression.json",
+      "sha256": "acbad45f1dacba63562921918cbe19c570c6b98c5fb528d161933a060a4d2bbe",
+      "bytes": 1600
+    }
+  ],
+  "excluded": [
+    "outputs/",
+    "__pycache__/",
+    "build artifacts"
+  ],
+  "original_readme_preserved_as": "docs/ORIGINAL_README_20261110.md"
+}

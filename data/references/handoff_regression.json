@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "reference_id": "handoff_v1_local_regression",
+  "source": "用户提供的Skyrme核物质程序_开发验证与九原胞调参工作流程_20261108.md 第6节",
+  "original_field": "parameter_functional_audit.json: forces.<force>.saturation.{rho0,E0,K,J,L,mstar_ratio}",
+  "provenance_limit": "本轮只读取交接文件转录表，未访问原Windows路径或原audit文件；用于回归，不算独立物理证据。",
+  "printed_resolution": {"rho0": 0.000001, "E0": 0.000001, "K0": 0.001, "J": 0.000001, "L": 0.000001, "mstar_isoscalar_over_m": 0.000001},
+  "tolerances": {"rho0": 0.0000005, "E0": 0.0000005, "K0": 0.0005, "J": 0.00001, "L": 0.00003, "mstar_isoscalar_over_m": 0.0000005},
+  "tolerance_reason": "rho0/E0/K0/质量按打印半格；J用交接T4给出的1e-5 MeV独立核对门槛，L给3e-5 MeV旧差分定位容差；J/L另列打印半格判定，不把数字小数位当作真实精度。",
+  "J_diagnostic_note": "三套J的解析值与转录表有约1e-6 MeV差异；用delta=0.001中央曲率可复现三套表值的打印位，支持差分截断量级解释。原audit算法未读取，不能据此断言其具体实现。",
+  "forces": {
+    "SIII": {"rho0": 0.145281, "E0": -15.856860, "K0": 355.431, "J": 28.159232, "L": 9.893737, "mstar_isoscalar_over_m": 0.762782},
+    "SkMstar": {"rho0": 0.160319, "E0": -15.776236, "K0": 216.658, "J": 30.032387, "L": 45.770413, "mstar_isoscalar_over_m": 0.788481},
+    "SLy4": {"rho0": 0.159536, "E0": -15.971853, "K0": 229.897, "J": 32.003885, "L": 45.960994, "mstar_isoscalar_over_m": 0.694664}
+  }
+}

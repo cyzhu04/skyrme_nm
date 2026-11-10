@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "reference_id": "Dutra2012_arXiv1202.3902v2_TableII",
+  "title": "Skyrme interaction and nuclear matter constraints",
+  "authors": "M. Dutra et al.",
+  "journal": "Physical Review C 85, 035201 (2012)",
+  "doi": "10.1103/PhysRevC.85.035201",
+  "url": "https://arxiv.org/pdf/1202.3902v2",
+  "html_url": "https://arxiv.org/html/1202.3902v2",
+  "version": "arXiv:1202.3902v2, revised 2012-05-29",
+  "read_on": "2026-11-08",
+  "accessed_content": "公开预印本PDF和HTML的Table II；出版元数据另由APS页面核对。未将预印本表页称作已读取的期刊正式PDF。",
+  "locator_correction": "交接文件写Table I；本次实际读取的v2中，Table I为宏观约束，原始力核物质值为Table II。",
+  "conventions": {
+    "Kprime": "Kprime = -Q0；下列Q0值已由原表Kprime反号。",
+    "effective_mass": "Table II mstar为对称核物质等标量质量比。",
+    "kinetic_constant": "所读表页未给逐套计算采用的C；不能将末位差异唯一归因于某一常数。",
+    "comparison": "同时报告打印半格内一致与宽于打印精度的版本约定容差；后者只用于量级定位，不宣称逐打印位复现。"
+  },
+  "printed_resolution": {"rho0": 0.001, "E0": 0.01, "K0": 0.01, "Q0": 0.01, "J": 0.01, "L": 0.01, "Ksym": 0.01, "Qsym": 0.01, "mstar_isoscalar_over_m": 0.01},
+  "comparison_tolerance": {"rho0": 0.0005, "E0": 0.03, "K0": 2.0, "Q0": 2.0, "J": 0.1, "L": 0.3, "Ksym": 2.0, "Qsym": 2.0, "mstar_isoscalar_over_m": 0.01},
+  "units": {"rho0": "fm^-3", "E0": "MeV", "K0": "MeV", "Q0": "MeV", "J": "MeV", "L": "MeV", "Ksym": "MeV", "Qsym": "MeV", "mstar_isoscalar_over_m": "dimensionless"},
+  "forces": {
+    "SIII": {
+      "locator": "Table II, PDF page 52 (1-based), row SIII [183]",
+      "printed": {"rho0": "0.145", "E0": "-15.85", "K0": "355.37", "Kprime": "-101.38", "J": "28.16", "L": "9.91", "Ksym": "-393.73", "Qsym": "130.45", "mstar_isoscalar_over_m": "0.76"},
+      "values": {"rho0": 0.145, "E0": -15.85, "K0": 355.37, "Q0": 101.38, "J": 28.16, "L": 9.91, "Ksym": -393.73, "Qsym": 130.45, "mstar_isoscalar_over_m": 0.76}
+    },
+    "SkMstar": {
+      "locator": "Table II, PDF page 53 (1-based), row SkM* [190]",
+      "printed": {"rho0": "0.160", "E0": "-15.77", "K0": "216.61", "Kprime": "386.09", "J": "30.03", "L": "45.78", "Ksym": "-155.94", "Qsym": "330.47", "mstar_isoscalar_over_m": "0.79"},
+      "values": {"rho0": 0.160, "E0": -15.77, "K0": 216.61, "Q0": -386.09, "J": 30.03, "L": 45.78, "Ksym": -155.94, "Qsym": 330.47, "mstar_isoscalar_over_m": 0.79}
+    },
+    "SLy4": {
+      "locator": "Table II, PDF page 54 (1-based), row SLy4 [207]",
+      "printed": {"rho0": "0.160", "E0": "-15.97", "K0": "229.91", "Kprime": "363.11", "J": "32.00", "L": "45.94", "Ksym": "-119.73", "Qsym": "521.53", "mstar_isoscalar_over_m": "0.69"},
+      "values": {"rho0": 0.160, "E0": -15.97, "K0": 229.91, "Q0": -363.11, "J": 32.00, "L": 45.94, "Ksym": -119.73, "Qsym": 521.53, "mstar_isoscalar_over_m": 0.69}
+    }
+  }
+}
