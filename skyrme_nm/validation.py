@@ -133,15 +133,70 @@ def _boolean(tier: str, name: str, actual: bool, source: str, **details: Any) ->
 
 def _aggregate(tier: str, name: str, cases: list[dict], atol: float,
                rtol: float, source: str, unit: str) -> dict:
-    for case in cases:
-        case["absolute_error"] = abs(case["actual"] - case["reference"])
-        case["tolerance"] = atol + rtol * abs(case["reference"])
-        case["normalized_error"] = case["absolute_error"] / case["tolerance"]
-    worst = max(cases, key=lambda c: c["normalized_error"])
-    result = _check(tier, name, worst["actual"], worst["reference"], worst["tolerance"],
-                    source, unit, sample_count=len(cases), worst_point=worst,
-                    max_absolute_error=max(c["absolute_error"] for c in cases),
-                    atol=atol, rtol=rtol)
+    """Check every sample before choosing a diagnostic worst point."""
+    def fail(reason: str, index: int | None = None, case: Any = None) -> dict:
+        # Keep invalid numbers as text, not NaN/Inf JSON numeric values.
+        return _check(
+            tier, name, None, None, 0.0, source, unit,
+            sample_count=len(cases), failure_reason=reason,
+            invalid_case_index=index,
+            invalid_case_repr=repr(case) if case is not None else None,
+            atol_repr=repr(atol), rtol_repr=repr(rtol),
+        )
+
+    if not cases:
+        return fail("empty cases")
+    try:
+        absolute_tol, relative_tol = float(atol), float(rtol)
+    except (TypeError, ValueError, OverflowError):
+        return fail("invalid tolerance")
+    if not all(math.isfinite(value) and value >= 0.0
+               for value in (absolute_tol, relative_tol)):
+        return fail("tolerances must be finite and nonnegative")
+
+    rows = []
+    for index, case in enumerate(cases):
+        try:
+            actual = float(case["actual"])
+            reference = float(case["reference"])
+            finite_case = _all_numbers_finite(case)
+        except (KeyError, TypeError, ValueError, OverflowError):
+            return fail("invalid sample", index, case)
+        if not finite_case or not all(map(math.isfinite, (actual, reference))):
+            return fail("nonfinite sample", index, case)
+
+        error = abs(actual - reference)
+        tolerance = absolute_tol + relative_tol * abs(reference)
+        if not all(map(math.isfinite, (error, tolerance))):
+            return fail("nonfinite error or tolerance", index, case)
+        if tolerance == 0.0:
+            # Exact comparisons must not divide by zero.
+            if error != 0.0:
+                return fail("nonzero error with zero tolerance", index, case)
+            normalized_error = 0.0
+        else:
+            normalized_error = error / tolerance
+            if not math.isfinite(normalized_error):
+                return fail("nonfinite normalized error", index, case)
+
+        # Do not add diagnostics to the caller's input dictionaries.
+        rows.append({
+            **case, "actual": actual, "reference": reference,
+            "absolute_error": error, "tolerance": tolerance,
+            "normalized_error": normalized_error,
+        })
+
+    worst = max(rows, key=lambda row: row["normalized_error"])
+    result = _check(
+        tier, name, worst["actual"], worst["reference"], worst["tolerance"],
+        source, unit, sample_count=len(rows), worst_point=worst,
+        max_absolute_error=max(row["absolute_error"] for row in rows),
+        atol=absolute_tol, rtol=relative_tol,
+    )
+    # The worst point is diagnostic; every sample must satisfy its tolerance.
+    result["passed"] = all(
+        row["absolute_error"] <= row["tolerance"] for row in rows
+    )
     return result
 
 
